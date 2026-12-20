@@ -8,7 +8,7 @@ Entry for the make.fun bounty [One Image: Santa's Reindeer Caught Napping on the
 
 ## How it works
 
-`main.py` is a self-contained Python program using only the standard library. The entry image (a single 1024×1024 JPEG, under 1 MiB) is embedded in the script as chunked base64. When run, it decodes the image, validates the JPEG header/footer, the 1 MiB size limit, and the 1024×1024 dimensions, then writes the image bytes to `/output/entry.png`.
+`main.py` is a short Python program using only the standard library. The entry image (a single 1024×1024 JPEG, under 1 MiB) is committed in this repository as `entry.jpg`, next to `main.py`. When run, `main.py` reads `entry.jpg` (from `MAKEFUN_BOT_DIR` when that environment variable is set, otherwise from its own folder), validates the JPEG header/footer, the 1 MiB size limit, and the 1024×1024 dimensions, then copies the image bytes unchanged to `/output/entry.png`, creating the `/output` folder if needed.
 
 ## Run
 
